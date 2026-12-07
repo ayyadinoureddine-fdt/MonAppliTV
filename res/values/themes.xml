@@ -1,4 +1,0 @@
-<resources>
-
-    <style name="Theme.MyTV" parent="android:Theme.Black.NoTitleBar.Fullscreen" />
-</resources>
